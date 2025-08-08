@@ -1,8 +1,14 @@
-# Ignore big videos and images
+# Ignore all large video and image files
 *.mp4
 *.jpg
-*.png
 *.jpeg
-DOCUMENTS AND OTHERS/
+*.png
+
+# Exclude these folders entirely
 Pictures/
 website interface/
+
+# Inside DOCUMENTS AND OTHERS, allow everything except images
+DOCUMENTS AND OTHERS/*.jpg
+DOCUMENTS AND OTHERS/*.jpeg
+DOCUMENTS AND OTHERS/*.png
