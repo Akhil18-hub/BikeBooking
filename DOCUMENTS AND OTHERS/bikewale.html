@@ -1,0 +1,497 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>BIKEWALE WEBSITE</title>
+  <link rel="stylesheet" href="style2.css">
+  <script src="javascript.js"></script>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+  <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+
+
+
+  <link rel="stylesheet"
+    href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200&icon_names=close" />
+
+
+</head>
+
+<body>
+  <section class="firstsection">
+    <nav>
+      <div class="left">
+        <button onclick="show()" class="clickon"><a href="#" style="text-decoration: none;color:grey;"><i
+              class="material-icons" style="font-size: 40px;">menu</i></a></button>
+
+        <img src="bikewale.png" alt="logo" id="stale" class="fir" height="50px" width="300px">
+
+      </div>
+
+      <div class="right">
+       
+
+        <div class="location">
+          <a href="#" id="demo" onclick="locationon()">
+            &nbsp;<i class="material-icons location-icon">place</i>
+            <span id="location-text">Location</span>
+          </a>
+          <ul class="cities">
+            <li><input type="search" placeholder="search..."
+                style="width: 120px;height:17px;font-size:15px;border:1px solid lightgreen;"></li>
+            <li><a href="#" onclick="updateLocation('Amaravati')">Amaravati</a></li>
+            <li><a href="#" onclick="updateLocation('Tirupati')">Tirupati</a></li>
+            <li><a href="#" onclick="updateLocation('Hyderabad')">Hyderabad</a></li>
+            <li><a href="#" onclick="updateLocation('Vizag')">Vizag</a></li>
+          </ul>
+        </div>
+
+
+
+        <div class="lang" style="margin-top: 7px;">
+          <a href="#" onclick="langon()"><i class="fa fa-language"></i>&nbsp;<span id="lang-text">Language</span></a>
+          <ul class="type cities">
+            <li><a href="#" onclick="updatelang('English')">English</a></li>
+            <li><a href="#" onclick="updatelang('Hindi')">Hindi</a></li>
+          </ul>
+        </div>
+        <a href="bikewalelogin.html">Login</a>
+      </div>
+
+    </nav>
+    <div class="sidebar">
+
+      <ul class="side">
+        <a href="#"><span onclick="off()" class="material-symbols-outlined" style="margin-left: 200px;">
+            close
+          </span></a>
+        <li class="li"><a href="bikewale.html">Home</a></li>
+        <li class="li"><a href="#lastsection">About</a></li>
+        <li class="li"><a href="#fifthsection">Explore</a></li>
+        <li class="li"><a href="#lastsection">Contact</a></li>
+      </ul>
+    </div>
+    <div class="main" onclick="allof();hypeof()">
+      <div class="inner">
+        <h2>Drop a gear and Disappear</h2>
+        <h3>Get Comprehensive Information on Bikes!</h3>
+        <input type="search" placeholder="🔍Search your bike here.....">
+      </div>
+    </div>
+
+  </section>
+  <section class="secondsection">
+    <h1>Featured Bikes</h1>
+    <ul class="firstul">
+      <li><a href="#">TRENDING</a></li>
+      <li><a href="#">POPULAR</a></li>
+      <li><a href="#">ELECTRIC</a></li>
+      <li><a href="#">UPCOMING</a></li>
+    </ul>
+    <diV class="list1">
+      <div class="flex box1">
+        <img src="triumph3.gif">
+        <div class="price tag1">
+          <b>Triumph Twin 900</b><br>
+          <span><b>₹ 1,79,292</b> <small>on wards</small></span><br>
+          <span>On-Road Price</span>
+          <p><a href="">Check On-Road Price</a></p>
+        </div>
+      </div>
+      <div class="flex box2">
+        <img src="gt.jpeg">
+        <div class="price tag2">
+          <b> Continental GT 650</b><br>
+          <span><b>₹ 3,79,468</b> <small>on wards</small></span><br>
+          <span>On-Road Price</span>
+          <p><a href="">Check On-Road Price</a></p>
+        </div>
+      </div>
+
+      <div class="flex box3">
+        <img src="mt.jpg">
+        <div class="price tag3">
+          <b>Yamaha MT 15 v2</b><br>
+          <span><b>₹ 2,04,089</b> <small>on wards</small></span><br>
+          <span>On-Road Price</span>
+          <p><a href="">Check On-Road Price</a></p>
+        </div>
+      </div>
+      <div class="flex box4">
+        <img src="ninja.jpg">
+        <div class="price tag4">
+          <b> Kawasaki Ninja H2R</b><br>
+          <span><b>₹ 92,34,730</b> <small>on wards</small></span><br>
+          <span>On-Road Price</span>
+          <p><a href="">Check On-Road Price</a></p>
+        </div>
+      </div>
+    </diV>
+    <p class="last"><a href="">All Trending bikes</a> <b style="font-size: 15px;">></b> </p>
+  </section>
+  <section class="thirdsection">
+    <h1>Get Offers on Popular Bikes</h1>
+    <div class="main1">
+
+      <div class="flexx dabba1">
+        <img src="bike5.png">
+        <div class="small pass1">
+
+          OLA S1 Pro<br>
+          <b>₹1,43,974 </b><small>Onwards</small><br>
+          <hr>
+          <p><a href="">Get Best Offer</a></p>
+        </div>
+      </div>
+      <div class="flexx dabba2">
+        <img src="bike4.jpg">
+        <div class="small pass3">
+          Ather 450X<br>
+          <b>₹1,48,608 </b><small>Onwards</small><br>
+          <hr>
+          <p><a href="">Get Best Offer</a></p>
+        </div>
+      </div>
+      <div class="flexx dabba3">
+        <img src="bike3.png">
+        <div class="small pass3">
+          Hero Pleasure+ Xtec<br>
+          <b>₹95,028 </b><small>Onwards</small><br>
+          <hr>
+          <p><a href="">Get Best Offer</a></p>
+
+        </div>
+      </div>
+      <div class="flexx dabba4">
+        <img src="bike6.jpeg">
+        <div class="small pass3">
+          Vespa SXL 125<br>
+          <b>₹1,62,571</b><small>Onwards</small><br>
+          <hr>
+          <p><a href="">Get Best Offer</a></p>
+
+        </div>
+      </div>
+      <div class="flexx dabba5">
+        <img src="bike1.png">
+        <div class="small pass3">
+
+          TVS Apache RTR 160<br>
+          <b>₹1,38,764 </b><small>Onwards</small><br>
+          <hr>
+          <p><a href="">Get Best Offer</a></p>
+
+        </div>
+      </div>
+
+    </div>
+  </section>
+  <section class="fourthsection">
+    <h1>Choose your Choice</h1>
+    <div class="extra">
+      <ul>
+        <li><a href="">Brand</a></li>
+        <li><a href="">Budget</a></li>
+        <li><a href="">Milage</a></li>
+        <li><a href="">Stylish</a></li>
+      </ul><br>
+      <div class="selection">
+
+        <diV class="squares square1">
+          <a href=""><img src="logo1.jpg" height="100px" width="150px"></a>
+          <P>TRIUMPH</P>
+        </diV>
+        <diV class="squares square1">
+          <a href=""><img src="logo2.jpg" height="100px" width="150px"></a>
+          <p>TVS</p>
+        </diV>
+        <diV class="squares square1">
+          <a href=""><img src="logo3.jpg" height="100px" width="150px"></a>
+          <p>YAMAHA</p>
+        </diV>
+        <diV class="squares square1">
+          <a href=""><img src="logo4.jpg" height="100px" width="150px"></a>
+          <p>BAJAJ</p>
+        </diV>
+        <diV class="squares square1">
+          <a href=""><img src="logo5.jpg" height="100px" width="150px"></a>
+          <p>BMW</p>
+        </diV>
+        <diV class="squares square1">
+          <a href=""> <img src="logo6.jpg" height="100px" width="150px"></a>
+          <p>DUCATI</p>
+        </diV>
+        <diV class="squares square1">
+          <a href=""> <img src="logo7.jpg" height="100px" width="150px"></a>
+          <p>HARLEY</p>
+
+        </diV>
+        <diV class="squares square1">
+          <a href=""><img src="logo8.jpg" height="100px" width="150px"></a>
+          <p>HERO</p>
+        </diV>
+        <diV class="squares square1">
+          <a href=""><img src="logo9.jpg" height="100px" width="150px"></a>
+          <p>HONDA</p>
+        </diV>
+        <diV class="squares square1">
+          <a href=""><img src="logo10.jpg" height="100px" width="150px"></a>
+          <p>ROYAL ENFIELD</p>
+        </diV>
+        <button><a href="">View More Brands</a></button>
+      </div>
+
+    </div>
+
+  </section>
+
+  <section class="fifthsection" id="fifthsection">
+    <div class="green">
+      <img class="logo" src="green.png" height="70px" width="70px">
+      <div class="jigra">
+        <div class="div1">
+
+          <h2>Go Green,Go Electric.</h2>
+          <p>40+ Electric Bikes and Scooters</p>
+        </div>
+        <div class="div2">
+          <button><a href="electric.html">Electric Bike</a> </button>
+          <button><a href="electric.html">Electric Scooter</a> </button>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <section class="fifthsection">
+    <div class="five">
+      <video class="video5" autoplay loop muted>
+        <source src="video5.mp4">
+      </video>
+      <div>
+        <h1>Explore The World!!</h1>
+        <input type="search" placeholder="🔍Search for your bike.....">
+      </div>
+    </div>
+
+  </section>
+
+  <section class="sixthsection">
+    <h1>Compare Bikes</h1>
+    <div class="compare">
+    
+      <table class="tab table1">
+        <tr>
+          <td>
+            <img src="kike1.png" height="150px" width="170px">
+          </td>
+          <td>
+            <img src="kike3.jpg" height="150px" width="170px">
+          </td>
+        </tr>
+        <tr>
+          <td style="height:70px;">
+            <p><small><b>Royal Enfield</b></small></p>
+            <p>Hunter 350</p>
+            <p><b>₹1,82,828</b> <small>Onwards</small></p>
+
+          </td>
+          <td style="height:70px;">
+            <p><small><b>TVS</b></small></p>
+            <p>Ronin</p>
+            <p><b>₹1,79,828</b> <small>Onwards</small></p>
+
+          </td>
+        </tr>
+        <tr>
+          <td colspan="2" height="50px" style="text-align: center;">
+            <hr>
+            <h3><a href="">Hunter 350 VS Ronin</a></h3>
+          </td>
+        </tr>
+      </table>
+
+      <table class="tab table2">
+        <tr>
+          <td>
+            <img src="kike2.png" height="150px" width="170px">
+          </td>
+          <td>
+            <img src="kike6.jpg" height="150px" width="170px">
+          </td>
+        </tr>
+        <tr>
+          <td style="height:70px;">
+            <p><small><b>TVS</b></small></p>
+            <p>Jupiter</p>
+            <p><b>₹95,597</b> <small>Onwards</small></p>
+
+          </td>
+          <td style="height:70px;">
+            <p><small><b>HONDA</b></small></p>
+            <p>Activa 6G</p>
+            <p><b>₹96,988</b> <small>Onwards</small></p>
+
+          </td>
+        </tr>
+        <tr>
+          <td colspan="2" height="50px" style="text-align: center;">
+            <hr>
+            <h3><a href=""> Jupiter VS Activa 6G</a></h3>
+          </td>
+        </tr>
+      </table>
+
+      <table class="tab table3">
+        <tr>
+          <td>
+            <img src="kike5.jpeg" height="150px" width="170px">
+          </td>
+          <td>
+            <img src="kike4.png" height="150px" width="170px">
+          </td>
+        </tr>
+        <tr>
+          <td style="height:70px;">
+            <p><small><b>HONDA</b></small></p>
+            <p>SP 125</p>
+            <p><b>₹1,07,243</b> <small>Onwards</small></p>
+
+          </td>
+          <td style="height:70px;">
+            <p><small><b>HONDA</b></small></p>
+            <p>Shine</p>
+            <p><b>₹1,01,732</b> <small>Onwards</small></p>
+
+          </td>
+        </tr>
+        <tr>
+          <td colspan="2" height="50px" style="text-align: center;">
+            <hr>
+            <h3><a href="">SP 125 VS Shine</a></h3>
+          </td>
+        </tr>
+      </table>
+
+    </div>
+  </section>
+  <diV class="down">
+    <h3><a href="index.html">Compare Your Bikes</a></h3>
+  </diV>
+
+  <section class="fifthsection">
+    <div class="green" style="width: 85%;">
+      <img class="logo" src="review1.png" height="150px" width="150px" style="margin-top:-25px;">
+      <div class="jigra">
+        <div class="div1">
+
+          <h2>Stand a Chance to Win</h2>
+          <p>write a detailed review and win</p>
+          <div style="border: 2px dotted black;background-color:bisque;margin:5px;">
+            Vocher Worth Rs.2000
+          </div>
+        </div>
+        <div class="div2">
+          <button style="padding:20px;"><a href="review.html" style="color: red;font-size:large;">Participate & Win</a>
+          </button>
+
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <section class="lastsection" id="lastsection">
+
+    <div class="bb block1">
+      <div>
+        <h4>Language:<a href="" style="color:rgb(94, 94, 133);text-decoration:none;font-size:14px;">English</a> <a
+            href="" style="color:rgb(85, 85, 145);text-decoration:none;font-size:15px;">Hindi</a></h4>
+      </div>
+      <div style="height: 50px;width:1px;border:1px solid whitesmoke;">
+
+      </div>
+      <div>
+        <a href="aboutus.html" style="color:black;text-decoration:none;font-size:18px;">About Us</a>
+      </div>
+      <div>
+        <a href="aboutus.html" style="color:black;text-decoration:none;font-size:18px;">Advertise</a>
+      </div>
+
+    </div>
+    <div class="bb block2">
+      <div>
+        <h3>CONNECT WITH US</h3>
+
+        <div style="display: flex;justify-content:space-around;">
+          <div>
+
+            <a href="#" class="fa fa-youtube"></a>
+          </div>
+          <div>
+            <a href="#" class="fa fa-twitter"></a>
+          </div>
+          <div>
+            <a href="#" class="fa fa-facebook"></a>
+          </div>
+          <div>
+            <a href="#" class="fa fa-instagram"></a>
+          </div>
+          <div>
+            <a href="#" class="fa fa-linkedin"></a>
+          </div>
+        </div>
+      </div>
+
+      <div class="store">
+        <h3>Download the app</h3>
+        <div style="display: flex;justify-content:space-around;">
+          <div>
+            <a href=""><img src="app.png" height="130px" width="100px" style="position: relative;bottom:47px;"></a>
+          </div>
+          <div>
+            <a href=""><img src="play.png" height="35px" width="100px"></a>
+          </div>
+        </div>
+      </div>
+
+    </div>
+
+
+    <div class="bb block3">
+      <div>
+        <a href=""><img src="brand4.png" height="150px" width="150px"></a>
+      </div>
+
+      <div style="height: 50px;width:1px;border:1px solid whitesmoke;"></div>
+
+      <div style="display: flex;">
+        <div>
+          <a href=""><img src="brand1.png" height="45px" width="90px" style="margin: 10px;"></a>
+        </div>
+        <div>
+          <a href=""><img src="brand2.png" height="45px" width="100px" style="margin: 10px;"></a>
+        </div>
+        <div>
+          <a href=""><img src="brand5.jpg" height="45px" width="100px" style="margin: 10px;"></a>
+        </div>
+
+        <div>
+          <a href=""><img src="brand3.png" height="50px" width="100px" style="margin: 10px;"></a>
+        </div>
+
+      </div>
+    </div>
+    <div class="bb block4">
+      <div>
+        <h3>&copy;Car Trade Tech.</h3>
+      </div>
+
+      <div>
+        <h3> Agreement & Privacy Policy</h3>
+      </div>
+    </div>
+  </section>
+</body>
+</html>
