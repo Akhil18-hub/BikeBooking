@@ -1,0 +1,8 @@
+# Ignore big videos and images
+*.mp4
+*.jpg
+*.png
+*.jpeg
+DOCUMENTS AND OTHERS/
+Pictures/
+website interface/
