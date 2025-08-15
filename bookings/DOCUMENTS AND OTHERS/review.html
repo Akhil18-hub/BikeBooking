@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Bike Reviews</title>
+    <link rel="stylesheet" href="review.css" />
+</head>
+<body>
+    <header>
+        <img src="bikewale.png" alt="BikeWale Logo" class="logo" />
+        <input type="text" placeholder="Search" class="search-bar" />
+    </header>
+    <section class="reviews">
+        <h1>User Reviews</h1>
+        <p>
+            3000+ unbiased, verified reviews from bike owners. Know the pros and cons of 200+ bike models from realowners.
+        </p>
+        <div class="review-submission">
+            <h2>Write a Review</h2>
+            <form id="reviewForm">
+                <input type="text" id="name" placeholder="Your Name" required />
+                <input type="text" id="bikeModel" placeholder="Bike Model" required />
+                <textarea id="reviewText" placeholder="Write your review here..." required></textarea>
+                <label>Rating:
+                    <select id="rating">
+                        <option value="1">1 Star</option>
+                        <option value="2">2 Stars</option>
+                        <option value="3">3 Stars</option>
+                        <option value="4">4 Stars</option>
+                        <option value="5">5 Stars</option>
+                    </select>
+                </label>
+                <button type="submit">Submit Review</button>
+            </form>
+        </div>
+        <h2>Recently Added Reviews</h2>
+        <div class="review-cards">
+            <div class="review-card">
+                <div class="review-user">Bhaskar Jyoti Nath</div>
+                <div class="review-bike">Royal Enfield Scram 411</div>
+                <div class="review-rating">⭐⭐⭐⭐⭐</div>
+                <p class="review-text">
+                    I own a Graphite Blue Scram 411. It's been more than 6 months since
+                    I am...
+                </p>
+                <a href="#">Read Full Review</a>
+            </div>
+            <div class="review-card">
+                <div class="review-user">Saran</div>
+                <div class="review-bike">TVS iQube</div>
+                <div class="review-rating">⭐⭐⭐</div>
+                <p class="review-text">
+                    Never go for TVS expecting the same standard as their petrol
+                    vehicles...
+                </p>
+                <a href="#">Read Full Review</a>
+            </div>
+            <div class="review-card">
+                <div class="review-user">Shiyam</div>
+                <div class="review-bike">Royal Enfield Himalayan 450</div>
+                <div class="review-rating">⭐⭐⭐⭐⭐</div>
+                <p class="review-text">
+                    I have a Himalayan bike best comfortable, best mileage...
+                </p>
+                <a href="#">Read Full Review</a>
+            </div>
+        </div>
+    </section>
+    <script src="review.js"></script>
+</body>
+</html>

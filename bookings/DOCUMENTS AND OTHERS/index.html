@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Compare Bikes</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="header">
+        <div class="logo">BikeWale</div>
+        <div class="search-bar">
+            <input type="text" placeholder="Search">
+            <button>🔍</button>
+        </div>
+        <div class="user-icons">
+            <button>📍</button>
+            <button>📅</button>
+            <button>Log In</button>
+        </div>
+    </header>
+    <main>
+        <section class="compare-section">
+            <h1>Compare Bikes</h1>
+            <p>
+                Are you confused between multiple bikes to choose from? Not sure what features should you compare?
+                Don't worry, bike comparison was never so easy. BikeWale brings you an amazing tool 'Compare Bikes'
+                for bike comparison based on prices, mileage, power, performance, and 100s of other features.
+            </p>
+            <div class="compare-cards">
+                <div class="card">
+                    <img src="bike4.jpg" alt="Select Bike">
+                    <p>Select Bike</p>
+                </div>
+                <div class="vs">VS</div>
+                <div class="card">
+                    <img src="bike3.png" alt="Select Bike">
+                    <p>Select Bike</p>
+                </div>
+                <div class="vs">VS</div>
+                <div class="card">
+                    <img src="kike1.png" alt="Select Bike">
+                    <p>Select Bike</p>
+                </div>
+                <div class="vs">VS</div>
+                <div class="card">
+                    <img src="kike3.jpg" alt="Select Bike">
+                    <p>Select Bike</p>
+                </div>
+            </div>
+            <button class="compare-btn">Compare</button>
+        </section>
+        <section class="popular-comparisons">
+            <h2>Popular Comparisons</h2>
+            <div class="tabs">
+                <button class="tab active" onclick="showCategory('bikes')">Bikes</button>
+                <button class="tab" onclick="showCategory('scooters')">Scooters</button>
+                <button class="tab" onclick="showCategory('cruisers')">Cruisers</button>
+                <button class="tab" onclick="showCategory('sports')">Sports</button>
+            </div>
+            <div class="comparison-cards" id="bikes">
+                <div class="bike-card"><img src="kike1.png" alt="Bike 1"></div>
+                <div class="bike-card"><img src="bike3.png" alt="Bike 2"></div>
+                <div class="bike-card"><img src="kike3.jpg" alt="Bike 3"></div>
+                <div class="bike-card"><img src="kike4.png" alt="Bike 4"></div>
+            </div>
+        </section>
+    </main>
+    <script src="script.js"></script>
+</body>
+</html>

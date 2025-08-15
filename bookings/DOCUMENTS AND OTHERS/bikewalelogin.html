@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Login / Register - BikeWale</title>
+    <link rel="stylesheet" href="bikewalelogin.css" />
+</head>
+<body>
+    <div class="background-overlay"></div>
+    <div class="login-container">
+        <div class="login-box">
+            <h2 id="form-title">LOGIN TO BIKEWALE</h2>
+            <form id="login-form" class="form">
+                <input type="email" name="email" placeholder="Email" required />
+                <input type="password" name="password" placeholder="Password" required />
+                <a href="#" class="forgot-password">Forgot password?</a>
+                <button type="submit" class="login-button">Log in</button>
+            </form>
+            <form id="signup-form" class="form hidden">
+                <input type="text" name="name" placeholder="Full Name" required />
+                <input type="email" name="email" placeholder="Email" required />
+                <input type="password" name="password" placeholder="Password" required />
+                <input type="password" name="confirm_password" placeholder="Confirm Password" required />
+                <button type="submit" class="login-button">Sign up</button>
+            </form>
+
+            <div class="divider">OR</div>
+            <a href="#" id="toggle-link" class="signup-link" onclick="toggleForm()">SIGN UP FOR BIKEWALE</a>
+        </div>
+    </div>
+    <script src="bikewalelogin.js"></script>
+</body>
+</html>
